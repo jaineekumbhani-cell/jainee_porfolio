@@ -1,0 +1,147 @@
+{
+  "products": [
+    {
+      "id": "bear-buddy-keychain",
+      "name": "Bear Buddy Keychain",
+      "collection": "Anime",
+      "type": "Keychains",
+      "price": 449,
+      "badge": "Bestseller",
+      "finish": "3D printed keychain",
+      "label": "KB",
+      "image": "./assets/keychain-bear-reference.png",
+      "description": "A textured black bear keychain with a tiny bow detail, styled like a cute collectible for tote bags and backpacks."
+    },
+    {
+      "id": "waving-panda-keychain",
+      "name": "Waving Panda Keychain",
+      "collection": "Pop Culture",
+      "type": "Keychains",
+      "price": 429,
+      "badge": "Cute pick",
+      "finish": "Glossy 3D print",
+      "label": "KP",
+      "image": "./assets/keychain-panda-reference.png",
+      "description": "A playful panda keychain with a waving pose and rounded toy-like finish for everyday bag styling."
+    },
+    {
+      "id": "bubble-octo-keychain",
+      "name": "Bubble Octo Keychain",
+      "collection": "Cartoons",
+      "type": "Keychains",
+      "price": 399,
+      "badge": "Giftable",
+      "finish": "Glossy 3D print",
+      "label": "KO",
+      "image": "./assets/keychain-octopus-reference.png",
+      "description": "A pastel octopus keychain duo look, translated into a soft rounded charm made for zips, pouches, and school bags."
+    },
+    {
+      "id": "bee-garden-magnet",
+      "name": "Bee Garden Magnet Set",
+      "collection": "Anime",
+      "type": "Magnet",
+      "price": 499,
+      "badge": "New",
+      "finish": "3D printed magnet set",
+      "label": "BG",
+      "image": "./assets/magnet-bee-reference.png",
+      "description": "A playful bee-and-hive magnet set that turns the fridge into a cute little display instead of just a utility surface."
+    },
+    {
+      "id": "butterfly-magnet",
+      "name": "Butterfly Magnet Set",
+      "collection": "Pop Culture",
+      "type": "Magnet",
+      "price": 349,
+      "badge": "Popular",
+      "finish": "Soft matte magnet",
+      "label": "BF",
+      "image": "./assets/magnet-butterfly-reference.png",
+      "description": "A soft pastel butterfly magnet set with simple sculptural shapes for a cleaner, sweeter fridge look."
+    },
+    {
+      "id": "retro-game-magnet",
+      "name": "Frame Magnet Set",
+      "collection": "Cartoons",
+      "type": "Magnet",
+      "price": 439,
+      "badge": "Fan fave",
+      "finish": "Gloss finish magnet",
+      "label": "FM",
+      "image": "./assets/magnet-frame-reference.png",
+      "description": "A bright frame-style magnet set with playful sculpted edges that makes fridge photos feel decorative and fun."
+    },
+    {
+      "id": "beach-house-pin-set",
+      "name": "Beach House Pin Set",
+      "collection": "TV Shows",
+      "type": "Pins",
+      "price": 289,
+      "badge": "Fan fave",
+      "finish": "Enamel-style pin set",
+      "label": "BH",
+      "image": "./assets/pin-cap-reference.png",
+      "description": "A playful mix of tiny statement pins styled on a cap, perfect for jackets, totes, and collector boards."
+    },
+    {
+      "id": "blue-pop-pin-set",
+      "name": "Blue Pop Pin Set",
+      "collection": "Pop Culture",
+      "type": "Pins",
+      "price": 269,
+      "badge": "Limited",
+      "finish": "Glossy badge pin",
+      "label": "BP",
+      "image": "./assets/pin-blue-reference.png",
+      "description": "A bright blue-and-yellow pin set with cartoon eyes and bold shapes that feels fun, graphic, and giftable."
+    },
+    {
+      "id": "sunny-frame-pin",
+      "name": "Sunny Frame Pin",
+      "collection": "Anime",
+      "type": "Pins",
+      "price": 239,
+      "badge": "Mini cute",
+      "finish": "Soft touch pin",
+      "label": "CF",
+      "description": "A sweet little statement pin option for soft looks, bright jackets, and everyday accessory layering."
+    },
+    {
+      "id": "cat-line-bookmark",
+      "name": "Cat Line Bookmark",
+      "collection": "TV Shows",
+      "type": "Bookmarks",
+      "price": 279,
+      "badge": "Reader fave",
+      "finish": "Metal outline bookmark",
+      "label": "CL",
+      "image": "./assets/bookmark-catline-reference.png",
+      "description": "A long-line cat bookmark that stretches across the page and feels charming the second you open your book."
+    },
+    {
+      "id": "cat-clip-bookmark",
+      "name": "Cat Clip Bookmark",
+      "collection": "Cartoons",
+      "type": "Bookmarks",
+      "price": 259,
+      "badge": "Cute gift",
+      "finish": "Clip bookmark",
+      "label": "CC",
+      "image": "./assets/bookmark-catclip-reference.png",
+      "description": "A peek-over cat bookmark that clips onto the page with a neat, simple silhouette and lots of personality."
+    },
+    {
+      "id": "wine-glass-bookmark",
+      "name": "Wine Glass Bookmark",
+      "collection": "Anime",
+      "type": "Bookmarks",
+      "price": 289,
+      "badge": "Collector pick",
+      "finish": "Graphic silhouette bookmark",
+      "label": "WG",
+      "image": "./assets/bookmark-wine-reference.png",
+      "description": "A playful wine-glass bookmark with a bold silhouette that feels witty, stylish, and perfect for gifting."
+    }
+  ]
+}
